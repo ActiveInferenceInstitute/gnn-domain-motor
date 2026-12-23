@@ -1,0 +1,34 @@
+{
+  "code_files": {
+    "motor_study/__init__.py": "a8bc1d05e293e7c42ed83bc9eb157c0234205989c8be2eec43af87c79802414f",
+    "motor_study/core.py": "99689022b0dd0e9150e4db752fff947e7260c2367c1a208ff463efea4380942f",
+    "motor_study/study.py": "cd408191ae345e8710f937becff88983ed2420562e8bb2383f9057494c246ded",
+    "run.sh": "11f83e28f2fa5f1762ee46bfbb151f1a51bc25c2f990240399a55c2558e0de06",
+    "tests/test_core.py": "9e7edb32b35c4cfc3f8dbb2d1b2f202f11107a74a065478e26712cf62025ce42",
+    "tests/test_study.py": "9e5127d179ee8d9a77b960566e5e77080258ce57b2e3f49ebf76f41a64f18a17"
+  },
+  "created_by": "motor_study.study",
+  "evidence_files": {
+    "analysis.json": {
+      "bytes": 6901,
+      "sha256": "24d919f812cae07b1a952d7ea7341a7744a4da5431cd249eaa1e284471e3d7b1"
+    },
+    "protocol.json": {
+      "bytes": 3955,
+      "sha256": "8d5b1f83c6c58d8a52b3f9feecf5b0081d8d484fda3e844dd33293f2016c9e45"
+    },
+    "report.md": {
+      "bytes": 2103,
+      "sha256": "e1ca72eb2640dc8705540224b4754e41bf43c21afe087398769234ecef278b74"
+    },
+    "results.json": {
+      "bytes": 6153,
+      "sha256": "3915ef05ff1ce963cfbafd05721a8364fa260279735af841a07f8ad4c1e4dfb6"
+    },
+    "trial-data.json": {
+      "bytes": 152084,
+      "sha256": "a67821be0abf7dedb13759367b361c86781b5335e6bb2228e6a7285b0d588f04"
+    }
+  },
+  "schema": "motor-manifest/v1"
+}

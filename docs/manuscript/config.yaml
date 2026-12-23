@@ -1,0 +1,33 @@
+paper:
+  title: "Motor learning and tool use: did the tool change, or did the movement drift?"
+  cover:
+    image: docs/manuscript/figures/cover.png
+    alt: "Graphical abstract. Did the tool change, or did the movement drift?. Gate passes: participant split disjoint; known recovery curve reproduced Held-out model comparison: two_rate_state_space: fitted [0.5, 0.25, 0.98, 0.04], held-out MSE. Scope: Publish a perturbation suite where identical errors arise from different causes. Report model recovery because multiple hidden learning mechanisms can produce similar adaptation curves."
+  frontmatter:
+  - 00a_plate.md
+  - 00b_plate.md
+  - 00c_plate.md
+  - 00d_plate.md
+authors:
+- name: Daniel Ari Friedman
+  affiliation: Active Inference Institute
+  email: daniel@activeinference.institute
+  orcid: 0000-0001-6232-9096
+publication:
+  release_status: unreleased
+metadata:
+  language: en
+manuscript_dir: docs/manuscript
+rendering:
+  section_breaks: false
+  figure_height_fraction: 0.59
+  front_matter_figure_height_fraction: 0.64
+  cover_height_fraction: 0.51
+  include_date: false
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false

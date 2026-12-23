@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-22",
+  "gate_checks": "two-rate and contextual baselines reproduce known synthetic recovery curve with preregistered recovery criterion; held-out participant split; mechanism distinction rule passes; calibration respects equal budget and fixed schedule is compared against no calibration and active rule; deterministic replay.",
+  "limitations": [
+    "Synthetic trial-level rotation/cursor sequences; no human participants, aim reports or aftereffects were downloaded.",
+    "Only two contexts (cues A/B), one rotation schedule family and fixed noise sd; active calibration simulation only resets model fast state on report.",
+    "Parameter grid is coarse and contextual fit recovers population parameters on a synthetic contextual generator; empirical mechanism interpretation remains deferred.",
+    "Held-out participants have deterministic parameter heterogeneity around the population parameters used for calibration; no real motor-learning claim follows."
+  ],
+  "models": {
+    "contextual_learner": "same two-rate update maintained separately per cue A/B; 4 parameters fit by deterministic grid search on development participants",
+    "known_recovery_criterion": "single-context 30-deg step: |first washout error| >= 5.0 deg and half-recovery <= 10 trials; both model classes must reproduce the independent recurrence",
+    "mechanism_distinction_rule": "contextual held-out MSE and switch-trial MSE at least 4x lower than the two-rate state-space model, and contextual grid fit recovers true population parameters",
+    "scoring": "held-out trial-wise squared error, context-switch trial MSE, first-washout aftereffect error, washout MAE and half-recovery trial error",
+    "two_rate_state_space": "single context-agnostic fast/slow adaptation states: x_fast' = a_fast*x_fast + b_fast*e, x_slow' = a_slow*x_slow + b_slow*e; predicted error = rotation - (x_fast+x_slow); 4 parameters fit by deterministic grid search on development participants"
+  },
+  "pinned_simulation": {
+    "aim_reports": {
+      "active_rule": "request report when |predicted error| >= 10.0 deg, cooldown 4 trials, budget 3",
+      "aftereffect_trial_index": 45,
+      "available_trials": "calibration window index 9..44 (trials 10-45); report reveals participant true adaptation for that trial and resets model fast state so total adaptation matches report",
+      "budget_per_participant": 3,
+      "fixed_trials_index": [
+        15,
+        25,
+        35
+      ]
+    },
+    "anchor_note": "No human cursor/aim trial records were downloaded; synthetic rotation sequences disclose the trial-level benchmark.",
+    "baseline_trials": 8,
+    "cue_schedule": "4-trial alternating A/B blocks starting A",
+    "development_participants": 16,
+    "held_out_participants": 8,
+    "noise_sd_deg": 1.2,
+    "parameter_grid": [
+      [
+        0.5,
+        0.65,
+        0.8
+      ],
+      [
+        0.25,
+        0.35,
+        0.45
+      ],
+      [
+        0.9,
+        0.95,
+        0.98
+      ],
+      [
+        0.04,
+        0.08,
+        0.12
+      ]
+    ],
+    "participant_heterogeneity": "each participant gets deterministic +/-0.05 fast a/b and +/-0.02 slow a/b jitter around population params; held out by participant_id",
+    "participants": 24,
+    "perturbation_end_trial": 45,
+    "rotation_schedule": "0 deg trials 1-8; +30 deg (cue A) / -25 deg (cue B) trials 9-45; 0 deg trials 46-60",
+    "seed_base": 27000,
+    "trials": 60,
+    "true_population_params": {
+      "a_fast": 0.65,
+      "a_slow": 0.95,
+      "b_fast": 0.35,
+      "b_slow": 0.08
+    },
+    "washout_start_index": 45
+  },
+  "release_boundary": "Local exploratory synthetic rotation-sequence pilot only. No remote writes, publication, merge or deposit. No human participant data or mechanism claim beyond the synthetic fixture; participant-split synthetic records only.",
+  "schema": "motor-pilot-protocol/v1",
+  "study": "Deferred Study 27: Motor learning and tool use"
+}
