@@ -367,7 +367,7 @@
       "limitations": [
         "Synthetic trial-level rotation/cursor sequences; no human participants, aim reports or aftereffects were downloaded.",
         "Only two contexts (cues A/B), one rotation schedule family and fixed noise sd; active calibration simulation only resets model fast state on report.",
-        "Parameter grid is coarse and contextual fit recovers population parameters on a synthetic contextual generator; empirical mechanism interpretation remains deferred.",
+        "Parameter grid is coarse and contextual fit recovers population parameters on a synthetic contextual generator; empirical mechanism interpretation Remains out of scope.",
         "Held-out participants have deterministic parameter heterogeneity around the population parameters used for calibration; no real motor-learning claim follows."
       ],
       "models": {
@@ -433,7 +433,7 @@
       },
       "release_boundary": "Local exploratory synthetic rotation-sequence pilot only. No remote writes, publication, merge or deposit. No human participant data or mechanism claim beyond the synthetic fixture; participant-split synthetic records only.",
       "schema": "motor-pilot-protocol/v1",
-      "study": "Deferred Study 27: Motor learning and tool use"
+      "study": "GNN Research Study 27: Motor learning and tool use"
     },
     "results.json": {
       "calibration_simulation": {
@@ -8461,11 +8461,11 @@
   },
   "evidence_files_sha256": {
     "analysis.json": "24d919f812cae07b1a952d7ea7341a7744a4da5431cd249eaa1e284471e3d7b1",
-    "protocol.json": "8d5b1f83c6c58d8a52b3f9feecf5b0081d8d484fda3e844dd33293f2016c9e45",
+    "protocol.json": "983181db862340b211c956040f5491c4fa8adc0ae3fddced8573153ca7069e3a",
     "results.json": "3915ef05ff1ce963cfbafd05721a8364fa260279735af841a07f8ad4c1e4dfb6",
     "trial-data.json": "a67821be0abf7dedb13759367b361c86781b5335e6bb2228e6a7285b0d588f04"
   },
-  "evidence_manifest_sha256": "c40f325121a283f1c070ac5d0b5ce5257f31f2ef00dad367a3816f67b76f46b8",
+  "evidence_manifest_sha256": "f16eefa773958b2cdf77fb461ee4f99371a139103943c56745f810fbbe986cb7",
   "study": 27,
   "title": "Motor learning and tool use"
 }

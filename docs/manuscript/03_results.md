@@ -2,7 +2,7 @@
 
 Primary evidence is shown in [@fig:results], secondary comparison in [@fig:sensitivity] and gate verification in [@fig:checks].
 
-Local exploratory synthetic rotation-sequence pilot for Deferred Study 27. No remote write or public release occurred.
+Local exploratory synthetic rotation-sequence pilot for GNN Research Study 27. No remote write or public release occurred.
 
 ## Gate checks
 
@@ -29,4 +29,4 @@ Known single-context recovery schedule: 30 deg step, first washout error **-20.3
 
 ## Interpretation boundary
 
-Synthetic 60-trial rotation sequences, synthetic participant heterogeneity and synthetic aim reports; no human cursor/aim records were downloaded. The contextual model reproduces the synthetic generator and strongly beats the single-context two-rate baseline on held-out context switches, satisfying the local identification criterion; fixed-schedule calibration reduces prediction error over no calibration while the threshold-triggered active rule improves less in this fixture. Mechanism interpretation remains deferred beyond this synthetic benchmark.
+Synthetic 60-trial rotation sequences, synthetic participant heterogeneity and synthetic aim reports; no human cursor/aim records were downloaded. The contextual model reproduces the synthetic generator and strongly beats the single-context two-rate baseline on held-out context switches, satisfying the local identification criterion; fixed-schedule calibration reduces prediction error over no calibration while the threshold-triggered active rule improves less in this fixture. Mechanism interpretation Remains out of scope beyond this synthetic benchmark.
