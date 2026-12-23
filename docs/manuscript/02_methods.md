@@ -18,7 +18,7 @@
 - **Findings:** held-out MSE 197.702 (two-rate) vs 11.660 (contextual); switch
   MSE 333.021 vs 12.037; aftereffect error 19.823° vs 4.388°. Calibration MSE:
   none 13.294, fixed 10.905, active 12.496.
-- **Deferred:** human trial records, aim reports, aftereffects, more contexts,
+- **Out of scope:** human trial records, aim reports, aftereffects, more contexts,
   delayed feedback, continuous rotations, finer parameter grids and model
   recovery beyond synthetic identification.
 - **Boundary:** synthetic protocol only; no remote/public/archive action; prior

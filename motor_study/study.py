@@ -54,7 +54,7 @@ def sha256_file(path: Path) -> str:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "motor-pilot-protocol/v1",
-        "study": "Deferred Study 27: Motor learning and tool use",
+        "study": "GNN Research Study 27: Motor learning and tool use",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory synthetic rotation-sequence pilot only. No remote writes, publication, merge or deposit. No human participant data or mechanism claim beyond the synthetic fixture; participant-split synthetic records only.",
         "pinned_simulation": {
@@ -92,7 +92,7 @@ def collect_protocol() -> dict[str, Any]:
         "limitations": [
             "Synthetic trial-level rotation/cursor sequences; no human participants, aim reports or aftereffects were downloaded.",
             "Only two contexts (cues A/B), one rotation schedule family and fixed noise sd; active calibration simulation only resets model fast state on report.",
-            "Parameter grid is coarse and contextual fit recovers population parameters on a synthetic contextual generator; empirical mechanism interpretation remains deferred.",
+            "Parameter grid is coarse and contextual fit recovers population parameters on a synthetic contextual generator; empirical mechanism interpretation Remains out of scope.",
             "Held-out participants have deterministic parameter heterogeneity around the population parameters used for calibration; no real motor-learning claim follows.",
         ],
     }
@@ -175,7 +175,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Motor learning and tool use pilot",
         "",
-        "Local exploratory synthetic rotation-sequence pilot for Deferred Study 27. No remote write or public release occurred.",
+        "Local exploratory synthetic rotation-sequence pilot for GNN Research Study 27. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",
@@ -218,7 +218,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
             "",
             "## Interpretation boundary",
             "",
-            "Synthetic 60-trial rotation sequences, synthetic participant heterogeneity and synthetic aim reports; no human cursor/aim records were downloaded. The contextual model reproduces the synthetic generator and strongly beats the single-context two-rate baseline on held-out context switches, satisfying the local identification criterion; fixed-schedule calibration reduces prediction error over no calibration while the threshold-triggered active rule improves less in this fixture. Mechanism interpretation remains deferred beyond this synthetic benchmark.",
+            "Synthetic 60-trial rotation sequences, synthetic participant heterogeneity and synthetic aim reports; no human cursor/aim records were downloaded. The contextual model reproduces the synthetic generator and strongly beats the single-context two-rate baseline on held-out context switches, satisfying the local identification criterion; fixed-schedule calibration reduces prediction error over no calibration while the threshold-triggered active rule improves less in this fixture. Mechanism interpretation Remains out of scope beyond this synthetic benchmark.",
             "",
         ]
     )

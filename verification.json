@@ -4,34 +4,33 @@
     "sha256": "24d919f812cae07b1a952d7ea7341a7744a4da5431cd249eaa1e284471e3d7b1"
   },
   "code_files_sha256": {
-    "motor_study/__init__.py": "a8bc1d05e293e7c42ed83bc9eb157c0234205989c8be2eec43af87c79802414f",
+    "motor_study/__init__.py": "929c6b77c938a65a5489e90980407742e2a4669378df718ef01bbe4a648c9715",
     "motor_study/core.py": "99689022b0dd0e9150e4db752fff947e7260c2367c1a208ff463efea4380942f",
-    "motor_study/study.py": "cd408191ae345e8710f937becff88983ed2420562e8bb2383f9057494c246ded",
-    "run.sh": "006303b6fa4607e3a8f0801f353544a86a65a71a096721faf84b45adda845c12",
+    "motor_study/study.py": "39a352650851f4fdfe64e2b3df962a58091ec3290ca311b0abe6696381fb6e8f",
+    "run.sh": "11f83e28f2fa5f1762ee46bfbb151f1a51bc25c2f990240399a55c2558e0de06",
     "tests/test_core.py": "9e7edb32b35c4cfc3f8dbb2d1b2f202f11107a74a065478e26712cf62025ce42",
     "tests/test_study.py": "9e5127d179ee8d9a77b960566e5e77080258ce57b2e3f49ebf76f41a64f18a17"
   },
-  "deferred_rank": 27,
   "evidence": {
     "files_sha256": {
       "analysis.json": "24d919f812cae07b1a952d7ea7341a7744a4da5431cd249eaa1e284471e3d7b1",
-      "protocol.json": "8d5b1f83c6c58d8a52b3f9feecf5b0081d8d484fda3e844dd33293f2016c9e45",
-      "report.md": "e1ca72eb2640dc8705540224b4754e41bf43c21afe087398769234ecef278b74",
+      "protocol.json": "983181db862340b211c956040f5491c4fa8adc0ae3fddced8573153ca7069e3a",
+      "report.md": "698eebe270b602ccfeaf5e1d61045c7288509cf2dd8398ae6f1c9c58b55c3559",
       "results.json": "3915ef05ff1ce963cfbafd05721a8364fa260279735af841a07f8ad4c1e4dfb6",
       "trial-data.json": "a67821be0abf7dedb13759367b361c86781b5335e6bb2228e6a7285b0d588f04"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "39534eba4ae6d6203cb68e226b200a81872e2b2a6f06e445a33e23fd6d115029",
+    "manifest_sha256": "70a3e721ac21ac5581719b1c0d92ad5920647f51cf493294324b7a53c2846f76",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 5,
       "log": "verification/replay.log",
-      "log_sha256": "726ec7c55c2577245dfaf71d635b147a8e58f941cdefc6de8b9352f40bb63543",
+      "log_sha256": "163a85bc9e2323e8f14a9dc8ebc1a1140fd7bd5295e46fdbcc717c0abb83dc11",
       "ok": true,
       "replayed_files": 5
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "acd4334dd06642249e7851752a5d06ee42b592a7d154e01275a897b8f94cd445"
+    "study_run_log_sha256": "e40f14950fd42c7dd45864c8fc3cc9acbb681b69ad8c6768628b0eed95712d84"
   },
   "gate_checks": {
     "baseline_trials": 8,
@@ -52,10 +51,10 @@
     "two_rate_parameter_fit_differs": true
   },
   "id": "27",
-  "name": "gnn-deferred-27-motor",
+  "name": "gnn-domain-motor",
   "protocol": {
     "file": "evidence/protocol.json",
-    "sha256": "8d5b1f83c6c58d8a52b3f9feecf5b0081d8d484fda3e844dd33293f2016c9e45"
+    "sha256": "983181db862340b211c956040f5491c4fa8adc0ae3fddced8573153ca7069e3a"
   },
   "python": "3.13.18",
   "release": {
@@ -65,12 +64,13 @@
     "state": "local exploratory candidate, unreleased",
     "uploaded": false
   },
-  "schema": "gnn-deferred-study-verification/v1",
+  "research_rank": 27,
+  "schema": "gnn-research-study-verification/v1",
   "stage": "exploratory-local-pilot",
   "study_metadata": {
     "date": "2026-12-22",
     "release_boundary": "Local exploratory synthetic rotation-sequence pilot only. No remote writes, publication, merge or deposit. No human participant data or mechanism claim beyond the synthetic fixture; participant-split synthetic records only.",
-    "study": "Deferred Study 27: Motor learning and tool use"
+    "study": "GNN Research Study 27: Motor learning and tool use"
   },
   "test_runs": {
     "Python 3.13.18": {
@@ -86,8 +86,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "094e67e423e083fe5ff5e1322914406b3162297ced13b28943c897f61e951e0b",
-    "verification/replay.log": "726ec7c55c2577245dfaf71d635b147a8e58f941cdefc6de8b9352f40bb63543",
-    "verification/study.log": "acd4334dd06642249e7851752a5d06ee42b592a7d154e01275a897b8f94cd445",
+    "verification/replay.log": "163a85bc9e2323e8f14a9dc8ebc1a1140fd7bd5295e46fdbcc717c0abb83dc11",
+    "verification/study.log": "e40f14950fd42c7dd45864c8fc3cc9acbb681b69ad8c6768628b0eed95712d84",
     "verification/test-index.csv": "58d6781c55e5f449883db07d3a6d35ed58c453a77ebed7ff5785832db97b1888"
   },
   "verified_utc": "2026-12-23T03:24:32+00:00"

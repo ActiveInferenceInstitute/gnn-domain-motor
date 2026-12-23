@@ -46,7 +46,7 @@
 synthetic aim reports; **no human cursor, aim-report or aftereffect records were
 downloaded**. The contextual model reproduces the synthetic generator and
 strongly outperforms the single-context two-rate baseline under this criterion,
-but empirical mechanism interpretation remains deferred outside this synthetic
+but empirical mechanism interpretation Remains out of scope outside this synthetic
 benchmark. See docs/review.md (`docs/review.md`).
 
 **Outlook.** The verified pilot and manuscript provide a reproducible baseline for follow-up analyses under the stated gate and release boundary. See [@fig:design], [@fig:results], [@fig:sensitivity] and [@fig:checks].

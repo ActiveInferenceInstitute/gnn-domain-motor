@@ -4,7 +4,7 @@
   "limitations": [
     "Synthetic trial-level rotation/cursor sequences; no human participants, aim reports or aftereffects were downloaded.",
     "Only two contexts (cues A/B), one rotation schedule family and fixed noise sd; active calibration simulation only resets model fast state on report.",
-    "Parameter grid is coarse and contextual fit recovers population parameters on a synthetic contextual generator; empirical mechanism interpretation remains deferred.",
+    "Parameter grid is coarse and contextual fit recovers population parameters on a synthetic contextual generator; empirical mechanism interpretation Remains out of scope.",
     "Held-out participants have deterministic parameter heterogeneity around the population parameters used for calibration; no real motor-learning claim follows."
   ],
   "models": {
@@ -70,5 +70,5 @@
   },
   "release_boundary": "Local exploratory synthetic rotation-sequence pilot only. No remote writes, publication, merge or deposit. No human participant data or mechanism claim beyond the synthetic fixture; participant-split synthetic records only.",
   "schema": "motor-pilot-protocol/v1",
-  "study": "Deferred Study 27: Motor learning and tool use"
+  "study": "GNN Research Study 27: Motor learning and tool use"
 }

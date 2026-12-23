@@ -1,6 +1,12 @@
 # Motor learning and tool use: did the tool change, or did the movement drift?
 
-**Status: unreleased research preprint; no DOI assigned.** Publication-ready manuscript for Motor learning and tool use in the Active Inference Institute GNN domain series, with the verified pilot code, pinned evidence, tests, historical receipt, six-chapter manuscript and tracked PDF, HTML and offline receipt.
+[Read the paper](paper/gnn-domain-motor.pdf) · [Manuscript source](docs/manuscript/) · [Reproduce the work](docs/release.md) · [Evidence](evidence/) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-motor/tree/v2026.12.23)
+
+Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
+
+**Preprint** · [DOI 10.5281/zenodo.25580563](https://doi.org/10.5281/zenodo.25580563) · [Concept DOI 10.5281/zenodo.25580562](https://doi.org/10.5281/zenodo.25580562) · [Zenodo record 25580563](https://zenodo.org/records/25580563) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-motor/releases/tag/v2026.12.23) · [Offline HTML](paper/gnn-domain-motor.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-motor/tree/main)
+
+**Status: published research preprint; DOI [10.5281/zenodo.25580563](https://doi.org/10.5281/zenodo.25580563) · Source release [v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-motor/tree/v2026.12.23).** Publication-ready manuscript for Motor learning and tool use in the Active Inference Institute GNN domain series, with the verified pilot code, pinned evidence, tests, historical receipt, six-chapter manuscript and tracked PDF, HTML and offline receipt.
 
 ## Question
 
