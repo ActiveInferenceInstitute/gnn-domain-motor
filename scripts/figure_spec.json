@@ -1,0 +1,93 @@
+{
+  "title": "Motor learning and tool use: did the tool change, or did the movement drift?",
+  "question": "Did the tool change, or did the movement drift?",
+  "slug": "motor",
+  "category": "Embodiment",
+  "headlines": [
+    "Gate passes: participant split disjoint; known recovery curve reproduced",
+    "Held-out model comparison:",
+    "two_rate_state_space: fitted [0.5, 0.25, 0.98, 0.04], held-out MSE"
+  ],
+  "design": {
+    "data": "24 synthetic participants (16 development, 8 held-out by participant ID), 60 Models compared, each fit by deterministic grid search on development",
+    "mechanism": "Infer mapping, context switches and sensory reliability from cursor errors and reported aim when available. Aim, sample a calibration movement or continue. Prefer accuracy with limited effort.",
+    "comparison": "Compare a two-rate state-space model and a contextual learner on held-out rotation sequences. Score trial-wise errors, aftereffects and recovery. Fit behavior before testing active calibration in simulation.",
+    "gate": "Proceed once two-rate and contextual baselines reproduce known synthetic recovery curves and a preregistered recovery criterion distinguishes proposed latent mechanisms. Defer mechanism interpretation if identification fails."
+  },
+  "gate_lines": [
+    "baseline_trials: 8",
+    "calibration_active_beats_none: True",
+    "calibration_budget_respected: True",
+    "calibration_fixed_beats_none: True",
+    "contextual_parameter_recovery_exact: True",
+    "development_participants: 16",
+    "held_out_participants: 8"
+  ],
+  "footer": "Publish a perturbation suite where identical errors arise from different causes. Report model recovery because multiple hidden learning mechanisms can produce similar adaptation curves.",
+  "alt": "Graphical abstract. Did the tool change, or did the movement drift?. Gate passes: participant split disjoint; known recovery curve reproduced Held-out model comparison: two_rate_state_space: fitted [0.5, 0.25, 0.98, 0.04], held-out MSE. Scope: Publish a perturbation suite where identical errors arise from different causes. Report model recovery because multiple hidden learning mechanisms can produce similar adaptation curves.",
+  "primary": {
+    "heading": "Fitted models and held-out evaluation",
+    "header": [
+      "Model",
+      "Fitted params [a_f, b_f, a_s, b_s]",
+      "Dev MSE",
+      "Held-out MSE",
+      "Switch MSE",
+      "Aftereffect error",
+      "Washout MAE",
+      "Half-life error (trials)"
+    ],
+    "rows": [
+      [
+        "two_rate_state_space",
+        "[0.5, 0.25, 0.98, 0.04]",
+        "193.834",
+        "197.702",
+        "333.021",
+        "19.823",
+        "6.925",
+        "8.625"
+      ],
+      [
+        "contextual_learner",
+        "[0.65, 0.35, 0.95, 0.08]",
+        "6.458",
+        "11.660",
+        "12.037",
+        "4.388",
+        "3.073",
+        "0.125"
+      ]
+    ]
+  },
+  "secondary": {
+    "heading": "Active calibration simulation (held-out participants, budget 3 reports each)",
+    "header": [
+      "Policy",
+      "Post-baseline MSE",
+      "Mean reports used",
+      "Max reports used"
+    ],
+    "rows": [
+      [
+        "no_calibration",
+        "13.294",
+        "0.00",
+        "0"
+      ],
+      [
+        "fixed_schedule",
+        "10.905",
+        "3.00",
+        "3"
+      ],
+      [
+        "active_large_error",
+        "12.496",
+        "2.88",
+        "3"
+      ]
+    ]
+  },
+  "short": "motor"
+}

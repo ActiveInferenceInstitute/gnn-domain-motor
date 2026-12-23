@@ -1,0 +1,338 @@
+{
+  "calibration_simulation": {
+    "active_large_error": {
+      "budget_per_participant": 3,
+      "max_reports_used": 3,
+      "mean_reports_used": 2.875,
+      "participants": 8,
+      "policy": "active_large_error",
+      "post_baseline_mse": 12.496042338,
+      "reported_trials_by_participant": [
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          14,
+          18
+        ],
+        [
+          10,
+          14,
+          18
+        ],
+        [
+          10,
+          14,
+          18
+        ],
+        [
+          10,
+          14,
+          18
+        ],
+        [
+          10,
+          14,
+          18
+        ],
+        [
+          10,
+          14,
+          18
+        ],
+        [
+          10,
+          14,
+          18
+        ]
+      ],
+      "reports_by_participant": [
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "fixed_schedule": {
+      "budget_per_participant": 3,
+      "max_reports_used": 3,
+      "mean_reports_used": 3.0,
+      "participants": 8,
+      "policy": "fixed_schedule",
+      "post_baseline_mse": 10.904642594,
+      "reported_trials_by_participant": [
+        [
+          16,
+          26,
+          36
+        ],
+        [
+          16,
+          26,
+          36
+        ],
+        [
+          16,
+          26,
+          36
+        ],
+        [
+          16,
+          26,
+          36
+        ],
+        [
+          16,
+          26,
+          36
+        ],
+        [
+          16,
+          26,
+          36
+        ],
+        [
+          16,
+          26,
+          36
+        ],
+        [
+          16,
+          26,
+          36
+        ]
+      ],
+      "reports_by_participant": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "no_calibration": {
+      "budget_per_participant": 3,
+      "max_reports_used": 0,
+      "mean_reports_used": 0.0,
+      "participants": 8,
+      "policy": "no_calibration",
+      "post_baseline_mse": 13.293737428,
+      "reported_trials_by_participant": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "reports_by_participant": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "fits": {
+    "contextual_learner": {
+      "contextual": true,
+      "development_mse": 6.457820276,
+      "param_dict": {
+        "a_fast": 0.65,
+        "a_slow": 0.95,
+        "b_fast": 0.35,
+        "b_slow": 0.08
+      },
+      "params": [
+        0.65,
+        0.35,
+        0.95,
+        0.08
+      ]
+    },
+    "two_rate_state_space": {
+      "contextual": false,
+      "development_mse": 193.833615332,
+      "param_dict": {
+        "a_fast": 0.5,
+        "a_slow": 0.98,
+        "b_fast": 0.25,
+        "b_slow": 0.04
+      },
+      "params": [
+        0.5,
+        0.25,
+        0.98,
+        0.04
+      ]
+    }
+  },
+  "held_out_evaluation": {
+    "contextual_learner": {
+      "aftereffect_abs_error": 4.387676438,
+      "contextual": true,
+      "half_life_abs_error_trials": 0.125,
+      "held_out_mse": 11.660119015,
+      "mean_observed_aftereffect": 18.198508951,
+      "mean_observed_half_life_trials": 1.25,
+      "mean_predicted_aftereffect": 16.562108774,
+      "mean_predicted_half_life_trials": 1.125,
+      "participants": 8,
+      "switch_trial_mse": 12.036877248,
+      "washout_mae": 3.072604227
+    },
+    "two_rate_state_space": {
+      "aftereffect_abs_error": 19.823146519,
+      "contextual": false,
+      "half_life_abs_error_trials": 8.625,
+      "held_out_mse": 197.702281934,
+      "mean_observed_aftereffect": 18.198508951,
+      "mean_observed_half_life_trials": 1.25,
+      "mean_predicted_aftereffect": -1.624637568,
+      "mean_predicted_half_life_trials": 9.875,
+      "participants": 8,
+      "switch_trial_mse": 333.020714575,
+      "washout_mae": 6.925236987
+    }
+  },
+  "known_recovery_curve": {
+    "checks": {
+      "aftereffect_threshold_met": true,
+      "contextual_reproduces_reference": true,
+      "half_life_limit_met": true,
+      "known_recovery_curve_reproduced": true,
+      "preregistered_recovery_criterion_met": true,
+      "two_rate_reproduces_reference": true
+    },
+    "contextual_max_abs_diff": 0.0,
+    "first_washout_abs_error": 20.358021147,
+    "first_washout_error": -20.358021147,
+    "half_recovery_trials": 1,
+    "reference_errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      30.0,
+      17.1,
+      13.542,
+      12.38484,
+      11.8599768,
+      11.515505136,
+      11.234766415,
+      10.986564009,
+      10.761579315,
+      10.556178385,
+      10.36828073,
+      10.19629889,
+      10.038860292,
+      9.8947289,
+      9.762778365,
+      -20.358021147,
+      -7.568612101,
+      -4.111857231,
+      -3.04738634,
+      -2.607379284,
+      -2.340592744,
+      -2.130974138,
+      -1.947881632,
+      -1.782504535,
+      -1.631673886
+    ],
+    "schedule": {
+      "baseline_trials": 5,
+      "cues": [
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "params": [
+        0.65,
+        0.35,
+        0.95,
+        0.08
+      ],
+      "perturbation_trials": 15,
+      "rotation_deg": 30.0,
+      "rotations": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trials": 30,
+      "washout_start_index": 20
+    },
+    "two_rate_max_abs_diff": 0.0
+  },
+  "schema": "motor-pilot-results/v1"
+}
