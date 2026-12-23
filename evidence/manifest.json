@@ -5,7 +5,7 @@
     "motor_study/study.py": "39a352650851f4fdfe64e2b3df962a58091ec3290ca311b0abe6696381fb6e8f",
     "run.sh": "11f83e28f2fa5f1762ee46bfbb151f1a51bc25c2f990240399a55c2558e0de06",
     "tests/test_core.py": "9e7edb32b35c4cfc3f8dbb2d1b2f202f11107a74a065478e26712cf62025ce42",
-    "tests/test_publication.py": "a0b3da7a5c3e1c05b00799277b77a16dceaa7e27bb70d517fc7151361a826b17",
+    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722",
     "tests/test_study.py": "9e5127d179ee8d9a77b960566e5e77080258ce57b2e3f49ebf76f41a64f18a17"
   },
   "created_by": "motor_study.study",

@@ -8465,7 +8465,7 @@
     "results.json": "3915ef05ff1ce963cfbafd05721a8364fa260279735af841a07f8ad4c1e4dfb6",
     "trial-data.json": "a67821be0abf7dedb13759367b361c86781b5335e6bb2228e6a7285b0d588f04"
   },
-  "evidence_manifest_sha256": "f16eefa773958b2cdf77fb461ee4f99371a139103943c56745f810fbbe986cb7",
+  "evidence_manifest_sha256": "70a3e721ac21ac5581719b1c0d92ad5920647f51cf493294324b7a53c2846f76",
   "study": 27,
   "title": "Motor learning and tool use"
 }
