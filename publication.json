@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.motor-learning-tool-use-movement-drift",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.motor-learning-tool-use-movement-drift"
+  },
   "alt": "Graphical abstract. Did the tool change, or did the movement drift?. Gate passes: participant split disjoint; known recovery curve reproduced Held-out model comparison: two_rate_state_space: fitted [0.5, 0.25, 0.98, 0.04], held-out MSE. Scope: Publish a perturbation suite where identical errors arise from different causes. Report model recovery because multiple hidden learning mechanisms can produce similar adaptation curves.",
   "category": "Embodiment",
   "components": {
